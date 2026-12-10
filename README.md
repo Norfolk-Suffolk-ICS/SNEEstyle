@@ -35,13 +35,13 @@ You can install the R package:
 - v2.0.3 directly from GitHub with:
 
 ``` r
-devtools::install_github('Norfolk-Suffolk-ICS/SNEEstyle')', ref = 'v2.0.3', force = TRUE, build_vignettes = TRUE)
+devtools::install_github('Norfolk-Suffolk-ICS/SNEEstyle', ref = 'v2.0.3', force = TRUE, build_vignettes = TRUE)
 ```
 
 -   the latest development version directly from GitHub with
 
 ``` r
-devtools::install_github('Norfolk-Suffolk-ICS/SNEEstyle')', force = TRUE, build_vignettes = TRUE)
+devtools::install_github('Norfolk-Suffolk-ICS/SNEEstyle', force = TRUE, build_vignettes = TRUE)
 ```
 
 If you are prompted to update packages during the install process, choose "None" as this can stop the install.
